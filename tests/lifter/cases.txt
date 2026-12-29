@@ -1,0 +1,327 @@
+movq_xx | movq xmm0, xmm1
+movq_xm | movq xmm0, qword ptr [eax]
+movq_mx | movq qword ptr [eax], xmm1
+movsd_xx | movsd xmm0, xmm1
+movsd_xm | movsd xmm0, qword ptr [eax]
+movsd_mx | movsd qword ptr [eax], xmm1
+movss_xx | movss xmm0, xmm1
+movss_xm | movss xmm0, dword ptr [eax]
+movss_mx | movss dword ptr [eax], xmm1
+movapd_xx | movapd xmm0, xmm1
+movapd_xm | movapd xmm0, xmmword ptr [eax]
+movapd_mx | movapd xmmword ptr [eax], xmm1
+movaps_xx | movaps xmm0, xmm1
+movaps_xm | movaps xmm0, xmmword ptr [eax]
+movaps_mx | movaps xmmword ptr [eax], xmm1
+movups_xx | movups xmm0, xmm1
+movups_xm | movups xmm0, xmmword ptr [eax]
+movups_mx | movups xmmword ptr [eax], xmm1
+movdqa_xx | movdqa xmm0, xmm1
+movdqa_xm | movdqa xmm0, xmmword ptr [eax]
+movdqa_mx | movdqa xmmword ptr [eax], xmm1
+movlpd_xm | movlpd xmm0, qword ptr [eax]
+movlpd_mx | movlpd qword ptr [eax], xmm1
+paddw_xx | paddw xmm0, xmm1
+paddw_xm | paddw xmm0, xmmword ptr [eax]
+paddd_xx | paddd xmm0, xmm1
+paddd_xm | paddd xmm0, xmmword ptr [eax]
+paddsw_xx | paddsw xmm0, xmm1
+paddsw_xm | paddsw xmm0, xmmword ptr [eax]
+paddusb_xx | paddusb xmm0, xmm1
+paddusb_xm | paddusb xmm0, xmmword ptr [eax]
+paddusw_xx | paddusw xmm0, xmm1
+paddusw_xm | paddusw xmm0, xmmword ptr [eax]
+psubb_xx | psubb xmm0, xmm1
+psubb_xm | psubb xmm0, xmmword ptr [eax]
+psubd_xx | psubd xmm0, xmm1
+psubd_xm | psubd xmm0, xmmword ptr [eax]
+psubsw_xx | psubsw xmm0, xmm1
+psubsw_xm | psubsw xmm0, xmmword ptr [eax]
+pand_xx | pand xmm0, xmm1
+pand_xm | pand xmm0, xmmword ptr [eax]
+por_xx | por xmm0, xmm1
+por_xm | por xmm0, xmmword ptr [eax]
+pxor_xx | pxor xmm0, xmm1
+pxor_xm | pxor xmm0, xmmword ptr [eax]
+packuswb_xx | packuswb xmm0, xmm1
+packuswb_xm | packuswb xmm0, xmmword ptr [eax]
+packssdw_xx | packssdw xmm0, xmm1
+packssdw_xm | packssdw xmm0, xmmword ptr [eax]
+pavgb_xx | pavgb xmm0, xmm1
+pavgb_xm | pavgb xmm0, xmmword ptr [eax]
+pavgw_xx | pavgw xmm0, xmm1
+pavgw_xm | pavgw xmm0, xmmword ptr [eax]
+pmaddwd_xx | pmaddwd xmm0, xmm1
+pmaddwd_xm | pmaddwd xmm0, xmmword ptr [eax]
+pmullw_xx | pmullw xmm0, xmm1
+pmullw_xm | pmullw xmm0, xmmword ptr [eax]
+pmulhw_xx | pmulhw xmm0, xmm1
+pmulhw_xm | pmulhw xmm0, xmmword ptr [eax]
+pmaxsw_xx | pmaxsw xmm0, xmm1
+pmaxsw_xm | pmaxsw xmm0, xmmword ptr [eax]
+punpcklbw_xx | punpcklbw xmm0, xmm1
+punpcklbw_xm | punpcklbw xmm0, xmmword ptr [eax]
+punpckhbw_xx | punpckhbw xmm0, xmm1
+punpckhbw_xm | punpckhbw xmm0, xmmword ptr [eax]
+unpcklpd_xx | unpcklpd xmm0, xmm1
+unpcklpd_xm | unpcklpd xmm0, xmmword ptr [eax]
+unpckhpd_xx | unpckhpd xmm0, xmm1
+unpckhpd_xm | unpckhpd xmm0, xmmword ptr [eax]
+mulsd_xx | mulsd xmm0, xmm1
+mulsd_xm | mulsd xmm0, qword ptr [eax]
+addsd_xx | addsd xmm0, xmm1
+addsd_xm | addsd xmm0, qword ptr [eax]
+subsd_xx | subsd xmm0, xmm1
+subsd_xm | subsd xmm0, qword ptr [eax]
+divsd_xx | divsd xmm0, xmm1
+divsd_xm | divsd xmm0, qword ptr [eax]
+sqrtsd_xx | sqrtsd xmm0, xmm1
+sqrtsd_xm | sqrtsd xmm0, qword ptr [eax]
+mulpd_xx | mulpd xmm0, xmm1
+mulpd_xm | mulpd xmm0, xmmword ptr [eax]
+addpd_xx | addpd xmm0, xmm1
+addpd_xm | addpd xmm0, xmmword ptr [eax]
+subpd_xx | subpd xmm0, xmm1
+subpd_xm | subpd xmm0, xmmword ptr [eax]
+mulps_xx | mulps xmm0, xmm1
+mulps_xm | mulps xmm0, xmmword ptr [eax]
+addps_xx | addps xmm0, xmm1
+addps_xm | addps xmm0, xmmword ptr [eax]
+subps_xx | subps xmm0, xmm1
+subps_xm | subps xmm0, xmmword ptr [eax]
+andpd_xx | andpd xmm0, xmm1
+andpd_xm | andpd xmm0, xmmword ptr [eax]
+andnpd_xx | andnpd xmm0, xmm1
+andnpd_xm | andnpd xmm0, xmmword ptr [eax]
+orpd_xx | orpd xmm0, xmm1
+orpd_xm | orpd xmm0, xmmword ptr [eax]
+orps_xx | orps xmm0, xmm1
+orps_xm | orps xmm0, xmmword ptr [eax]
+xorpd_xx | xorpd xmm0, xmm1
+xorpd_xm | xorpd xmm0, xmmword ptr [eax]
+xorps_xx | xorps xmm0, xmm1
+xorps_xm | xorps xmm0, xmmword ptr [eax]
+pcmpeqd_xx | pcmpeqd xmm0, xmm1
+pcmpeqd_xm | pcmpeqd xmm0, xmmword ptr [eax]
+pcmpgtb_xx | pcmpgtb xmm0, xmm1
+pcmpgtb_xm | pcmpgtb xmm0, xmmword ptr [eax]
+paddq_xx | paddq xmm0, xmm1
+paddq_xm | paddq xmm0, xmmword ptr [eax]
+psubq_xx | psubq xmm0, xmm1
+psubq_xm | psubq xmm0, xmmword ptr [eax]
+cvtdq2pd_xx | cvtdq2pd xmm0, xmm1
+cvtdq2pd_xm | cvtdq2pd xmm0, qword ptr [eax]
+cvtsi2sd_r | cvtsi2sd xmm0, ecx
+cvtsi2sd_m | cvtsi2sd xmm0, dword ptr [eax]
+movq_mm | movq mm0, mm1
+movq_mmm | movq mm0, qword ptr [eax]
+paddw_mm | paddw mm0, mm1
+paddw_mmm | paddw mm0, qword ptr [eax]
+paddd_mm | paddd mm0, mm1
+paddd_mmm | paddd mm0, qword ptr [eax]
+paddsw_mm | paddsw mm0, mm1
+paddsw_mmm | paddsw mm0, qword ptr [eax]
+paddusb_mm | paddusb mm0, mm1
+paddusb_mmm | paddusb mm0, qword ptr [eax]
+paddusw_mm | paddusw mm0, mm1
+paddusw_mmm | paddusw mm0, qword ptr [eax]
+psubb_mm | psubb mm0, mm1
+psubb_mmm | psubb mm0, qword ptr [eax]
+psubd_mm | psubd mm0, mm1
+psubd_mmm | psubd mm0, qword ptr [eax]
+psubsw_mm | psubsw mm0, mm1
+psubsw_mmm | psubsw mm0, qword ptr [eax]
+pand_mm | pand mm0, mm1
+pand_mmm | pand mm0, qword ptr [eax]
+por_mm | por mm0, mm1
+por_mmm | por mm0, qword ptr [eax]
+pxor_mm | pxor mm0, mm1
+pxor_mmm | pxor mm0, qword ptr [eax]
+packuswb_mm | packuswb mm0, mm1
+packuswb_mmm | packuswb mm0, qword ptr [eax]
+packssdw_mm | packssdw mm0, mm1
+packssdw_mmm | packssdw mm0, qword ptr [eax]
+pavgb_mm | pavgb mm0, mm1
+pavgb_mmm | pavgb mm0, qword ptr [eax]
+pavgw_mm | pavgw mm0, mm1
+pavgw_mmm | pavgw mm0, qword ptr [eax]
+pmaddwd_mm | pmaddwd mm0, mm1
+pmaddwd_mmm | pmaddwd mm0, qword ptr [eax]
+pmullw_mm | pmullw mm0, mm1
+pmullw_mmm | pmullw mm0, qword ptr [eax]
+pmulhw_mm | pmulhw mm0, mm1
+pmulhw_mmm | pmulhw mm0, qword ptr [eax]
+pmaxsw_mm | pmaxsw mm0, mm1
+pmaxsw_mmm | pmaxsw mm0, qword ptr [eax]
+punpcklbw_mm | punpcklbw mm0, mm1
+punpcklbw_mmm | punpcklbw mm0, dword ptr [eax]
+punpckhbw_mm | punpckhbw mm0, mm1
+punpckhbw_mmm | punpckhbw mm0, qword ptr [eax]
+pcmpeqd_mm | pcmpeqd mm0, mm1
+pcmpeqd_mmm | pcmpeqd mm0, qword ptr [eax]
+pcmpgtb_mm | pcmpgtb mm0, mm1
+pcmpgtb_mmm | pcmpgtb mm0, qword ptr [eax]
+paddq_mm | paddq mm0, mm1
+paddq_mmm | paddq mm0, qword ptr [eax]
+psubq_mm | psubq mm0, mm1
+psubq_mmm | psubq mm0, qword ptr [eax]
+psllq_x1 | psllq xmm0, 1
+psllq_mm1 | psllq mm0, 1
+psllq_x13 | psllq xmm0, 13
+psllq_mm13 | psllq mm0, 13
+psllq_x52 | psllq xmm0, 52
+psllq_mm52 | psllq mm0, 52
+psllq_x64 | psllq xmm0, 64
+psllq_mm64 | psllq mm0, 64
+psllq_xx | psllq xmm0, xmm1
+psllq_mm | psllq mm0, mm1
+psrlq_x1 | psrlq xmm0, 1
+psrlq_mm1 | psrlq mm0, 1
+psrlq_x12 | psrlq xmm0, 12
+psrlq_mm12 | psrlq mm0, 12
+psrlq_x52 | psrlq xmm0, 52
+psrlq_mm52 | psrlq mm0, 52
+psrlq_x64 | psrlq xmm0, 64
+psrlq_mm64 | psrlq mm0, 64
+psrlq_xx | psrlq xmm0, xmm1
+psrlq_mm | psrlq mm0, mm1
+psraw_x1 | psraw xmm0, 1
+psraw_mm1 | psraw mm0, 1
+psraw_x4 | psraw xmm0, 4
+psraw_mm4 | psraw mm0, 4
+psraw_x15 | psraw xmm0, 15
+psraw_mm15 | psraw mm0, 15
+psraw_x16 | psraw xmm0, 16
+psraw_mm16 | psraw mm0, 16
+psraw_xx | psraw xmm0, xmm1
+psraw_mm | psraw mm0, mm1
+psrad_x1 | psrad xmm0, 1
+psrad_mm1 | psrad mm0, 1
+psrad_x7 | psrad xmm0, 7
+psrad_mm7 | psrad mm0, 7
+psrad_x31 | psrad xmm0, 31
+psrad_mm31 | psrad mm0, 31
+psrad_x32 | psrad xmm0, 32
+psrad_mm32 | psrad mm0, 32
+psrad_xx | psrad xmm0, xmm1
+psrad_mm | psrad mm0, mm1
+psrlw_x1 | psrlw xmm0, 1
+psrlw_mm1 | psrlw mm0, 1
+psrlw_x8 | psrlw xmm0, 8
+psrlw_mm8 | psrlw mm0, 8
+psrlw_x15 | psrlw xmm0, 15
+psrlw_mm15 | psrlw mm0, 15
+psrlw_x16 | psrlw xmm0, 16
+psrlw_mm16 | psrlw mm0, 16
+psrlw_xx | psrlw xmm0, xmm1
+psrlw_mm | psrlw mm0, mm1
+pshufd_0 | pshufd xmm0, xmm1, 0
+pshuflw_0 | pshuflw xmm0, xmm1, 0
+pshufhw_0 | pshufhw xmm0, xmm1, 0
+shufps_0 | shufps xmm0, xmm1, 0
+pshufw_0 | pshufw mm0, mm1, 0
+pshufd_27 | pshufd xmm0, xmm1, 27
+pshuflw_27 | pshuflw xmm0, xmm1, 27
+pshufhw_27 | pshufhw xmm0, xmm1, 27
+shufps_27 | shufps xmm0, xmm1, 27
+pshufw_27 | pshufw mm0, mm1, 27
+pshufd_78 | pshufd xmm0, xmm1, 78
+pshuflw_78 | pshuflw xmm0, xmm1, 78
+pshufhw_78 | pshufhw xmm0, xmm1, 78
+shufps_78 | shufps xmm0, xmm1, 78
+pshufw_78 | pshufw mm0, mm1, 78
+pshufd_177 | pshufd xmm0, xmm1, 177
+pshuflw_177 | pshuflw xmm0, xmm1, 177
+pshufhw_177 | pshufhw xmm0, xmm1, 177
+shufps_177 | shufps xmm0, xmm1, 177
+pshufw_177 | pshufw mm0, mm1, 177
+pshufd_228 | pshufd xmm0, xmm1, 228
+pshuflw_228 | pshuflw xmm0, xmm1, 228
+pshufhw_228 | pshufhw xmm0, xmm1, 228
+shufps_228 | shufps xmm0, xmm1, 228
+pshufw_228 | pshufw mm0, mm1, 228
+pshufd_85 | pshufd xmm0, xmm1, 85
+pshuflw_85 | pshuflw xmm0, xmm1, 85
+pshufhw_85 | pshufhw xmm0, xmm1, 85
+shufps_85 | shufps xmm0, xmm1, 85
+pshufw_85 | pshufw mm0, mm1, 85
+pshufd_238 | pshufd xmm0, xmm1, 238
+pshuflw_238 | pshuflw xmm0, xmm1, 238
+pshufhw_238 | pshufhw xmm0, xmm1, 238
+shufps_238 | shufps xmm0, xmm1, 238
+pshufw_238 | pshufw mm0, mm1, 238
+pshufd_68 | pshufd xmm0, xmm1, 68
+pshuflw_68 | pshuflw xmm0, xmm1, 68
+pshufhw_68 | pshufhw xmm0, xmm1, 68
+shufps_68 | shufps xmm0, xmm1, 68
+pshufw_68 | pshufw mm0, mm1, 68
+shufpd_0 | shufpd xmm0, xmm1, 0
+shufpd_1 | shufpd xmm0, xmm1, 1
+shufpd_2 | shufpd xmm0, xmm1, 2
+shufpd_3 | shufpd xmm0, xmm1, 3
+cmpsd_0 | cmpsd xmm0, xmm1, 0
+cmppd_0 | cmppd xmm0, xmm1, 0
+cmpsd_1 | cmpsd xmm0, xmm1, 1
+cmppd_1 | cmppd xmm0, xmm1, 1
+cmpsd_2 | cmpsd xmm0, xmm1, 2
+cmppd_2 | cmppd xmm0, xmm1, 2
+cmpsd_3 | cmpsd xmm0, xmm1, 3
+cmppd_3 | cmppd xmm0, xmm1, 3
+cmpsd_4 | cmpsd xmm0, xmm1, 4
+cmppd_4 | cmppd xmm0, xmm1, 4
+cmpsd_5 | cmpsd xmm0, xmm1, 5
+cmppd_5 | cmppd xmm0, xmm1, 5
+cmpsd_6 | cmpsd xmm0, xmm1, 6
+cmppd_6 | cmppd xmm0, xmm1, 6
+cmpsd_7 | cmpsd xmm0, xmm1, 7
+cmppd_7 | cmppd xmm0, xmm1, 7
+cmpsd_m | cmpsd xmm0, qword ptr [eax], 1
+comisd | comisd xmm0, xmm1; sete dl; setb dh; setp cl
+ucomisd | ucomisd xmm0, xmm1; sete dl; setb dh; setp cl
+pextrw_x0 | pextrw edx, xmm1, 0
+pinsrw_x0 | pinsrw xmm0, ecx, 0
+pextrw_mm0 | pextrw edx, mm1, 0
+pinsrw_mm0 | pinsrw mm0, ecx, 0
+pextrw_x1 | pextrw edx, xmm1, 1
+pinsrw_x1 | pinsrw xmm0, ecx, 1
+pextrw_mm1 | pextrw edx, mm1, 1
+pinsrw_mm1 | pinsrw mm0, ecx, 1
+pextrw_x2 | pextrw edx, xmm1, 2
+pinsrw_x2 | pinsrw xmm0, ecx, 2
+pextrw_mm2 | pextrw edx, mm1, 2
+pinsrw_mm2 | pinsrw mm0, ecx, 2
+pextrw_x3 | pextrw edx, xmm1, 3
+pinsrw_x3 | pinsrw xmm0, ecx, 3
+pextrw_mm3 | pextrw edx, mm1, 3
+pinsrw_mm3 | pinsrw mm0, ecx, 3
+pextrw_x4 | pextrw edx, xmm1, 4
+pinsrw_x4 | pinsrw xmm0, ecx, 4
+pextrw_mm4 | pextrw edx, mm1, 4
+pinsrw_mm4 | pinsrw mm0, ecx, 4
+pextrw_x5 | pextrw edx, xmm1, 5
+pinsrw_x5 | pinsrw xmm0, ecx, 5
+pextrw_mm5 | pextrw edx, mm1, 5
+pinsrw_mm5 | pinsrw mm0, ecx, 5
+pextrw_x6 | pextrw edx, xmm1, 6
+pinsrw_x6 | pinsrw xmm0, ecx, 6
+pextrw_mm6 | pextrw edx, mm1, 6
+pinsrw_mm6 | pinsrw mm0, ecx, 6
+pextrw_x7 | pextrw edx, xmm1, 7
+pinsrw_x7 | pinsrw xmm0, ecx, 7
+pextrw_mm7 | pextrw edx, mm1, 7
+pinsrw_mm7 | pinsrw mm0, ecx, 7
+movd_xr | movd xmm0, ecx
+movd_rx | movd edx, xmm1
+movd_xm | movd xmm0, dword ptr [eax]
+movd_mx | movd dword ptr [eax], xmm1
+movd_mr | movd mm0, ecx
+movd_rm | movd edx, mm1
+movd_mmm | movd mm0, dword ptr [eax]
+movd_mm_store | movd dword ptr [eax], mm1
+movq_store_mm | movq qword ptr [eax], mm1
+pmovmskb_x | pmovmskb edx, xmm1
+pmovmskb_mm | pmovmskb edx, mm1
+cvtsd2si | cvtsd2si edx, xmm1
+cvttsd2si | cvttsd2si edx, xmm1
+cvtps2pi | cvtps2pi mm0, xmm1
+cvtps2pi_m | cvtps2pi mm0, qword ptr [eax]

@@ -1,0 +1,3 @@
+# Lifted functions the host replaces (recomp lift --hooks): shims/fps.cpp
+0040B000
+0040B0F0

@@ -1,0 +1,12 @@
+# game data and everything made from the game's exe: never in the repository
+game/
+generated/
+build/
+dist/
+# logs and local leftovers
+*.log
+recomp_discovered.txt
+*.orig
+*.rej
+__pycache__/
+.DS_Store

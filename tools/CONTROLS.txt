@@ -1,0 +1,17 @@
+NiGHTS into Dreams for PS5
+
+Left stick / D-pad   move
+Cross                A
+Circle               B
+Square               X
+Triangle             Y
+Options              Start
+Touch pad click      Back
+L3 + R3              performance panel on / off
+
+Settings (files in the data/ folder next to eboot.bin)
+  output           a text file holding 1080 or 1440 renders below 4K
+  fps30            an empty file: the original 30 fps
+  UserConfig.cfg   the game's display settings (made on the first start)
+  Keyboard.cfg     the game's input settings (InputWay="1" = controller)
+  nights.log       what the last run did; nights.prev.log is the run before
