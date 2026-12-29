@@ -16,7 +16,24 @@ No game data is included. You need your own Steam copy.
 
 Only this build of `Nights.exe` works (SHA-256 `6395ad7027cb4b606534f763d815a8c3b0cbcac442b230fb6541f432bca16c3e`).
 
-Controls and settings: [tools/CONTROLS.txt](tools/CONTROLS.txt).
+## Controls
+
+| DualSense | Game (as on an Xbox controller) |
+| --- | --- |
+| Left stick / D-pad | Left stick / D-pad: move |
+| Right stick | Right stick |
+| Cross | A |
+| Circle | B |
+| Square | X |
+| Triangle | Y |
+| L1 / R1 | LB / RB |
+| L2 / R2 | LT / RT |
+| L3 / R3 | Left / right stick click |
+| Options | Start |
+| Touch pad click | Back |
+| L3 + R3 | Performance panel on / off |
+
+Settings files are described in [tools/CONTROLS.txt](tools/CONTROLS.txt).
 
 ## Build
 

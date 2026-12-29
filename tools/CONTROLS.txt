@@ -5,6 +5,10 @@ Cross                A
 Circle               B
 Square               X
 Triangle             Y
+Right stick          right stick
+L1 / R1              LB / RB
+L2 / R2              LT / RT
+L3 / R3              stick clicks
 Options              Start
 Touch pad click      Back
 L3 + R3              performance panel on / off
